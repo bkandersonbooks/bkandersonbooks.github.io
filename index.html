@@ -45,7 +45,7 @@
       grid-template-columns:280px 1fr;
       gap:28px;
       align-items:center;
-      background:linear-gradient(180deg, rgba(20,22,34,.98), rgba(11,12,16,.95));
+      background:linear-gradient(180deg,rgba(20,22,34,.98),rgba(11,12,16,.95));
       border:1px solid var(--cardBorder);
       border-radius:24px;
       padding:28px;
@@ -138,7 +138,8 @@
       font-weight:bold;
     }
 
-    /* Featured WHY SEVEN? book */
+    /* Featured book layout */
+
     .why-seven-feature{
       display:grid;
       grid-template-columns:minmax(190px,270px) minmax(0,1fr);
@@ -237,11 +238,11 @@
       margin:0 0 18px;
     }
 
-   .what-if-books{
-  display:grid;
-  grid-template-columns:repeat(2,minmax(0,1fr));
-  gap:16px;
-}
+    .what-if-books{
+      display:grid;
+      grid-template-columns:repeat(2,minmax(0,1fr));
+      gap:16px;
+    }
 
     .what-if-book{
       border:1px solid var(--cardBorder);
@@ -306,6 +307,7 @@
     }
 
     @media (max-width:900px){
+
       .hero{
         grid-template-columns:1fr;
       }
@@ -328,13 +330,18 @@
         grid-template-columns:1fr;
       }
     }
+
   </style>
 </head>
 
 <body>
+
   <div class="page">
 
+    <!-- AUTHOR HEADER -->
+
     <section class="hero">
+
       <div class="portrait-wrap">
         <img src="bk-anderson.jpg"
              alt="Portrait of B.K. Anderson"
@@ -342,6 +349,7 @@
       </div>
 
       <div class="hero-copy">
+
         <h1>B.K. Anderson</h1>
 
         <p class="tagline">
@@ -357,25 +365,33 @@
         </p>
 
         <div class="actions">
-          <a class="btn" href="books.html">Browse All Books</a>
+
+          <a class="btn" href="books.html">
+            Browse All Books
+          </a>
 
           <a class="btn"
              href="https://www.amazon.com/stores/Brian-K-Anderson/author/B0G2KBTMPX"
              target="_blank"
              rel="noopener">
-             Buy on Amazon
+            Buy on Amazon
           </a>
 
           <a class="btn" href="mailto:keithier@benlomand.net">
             Contact
           </a>
 
-          <a href="about.html" class="btn">
+          <a class="btn" href="about.html">
             About the Author
           </a>
+
         </div>
 
         <div class="series-links">
+
+          <a class="btn what-if-btn" href="WhyBees.html">
+            WHY BEES?
+          </a>
 
           <a class="btn" href="What-if.html">
             What If?
@@ -422,72 +438,71 @@
           </a>
 
         </div>
+
       </div>
+
     </section>
 
 
-<!-- WHY SEVEN? BOOK TWO FEATURED RELEASE -->
+    <!-- WHY BEES? FEATURED NEW RELEASE -->
 
-<section class="why-seven-feature" aria-labelledby="why-seven-book2-title">
+    <section class="why-seven-feature"
+             aria-labelledby="why-bees-title">
 
-  <a class="why-seven-cover" href="Why Seven2.html">
-    <img
-      src="Why Seven2.jpg"
-      alt="WHY SEVEN? Beyond the Pattern by B. K. Anderson"
-      loading="lazy">
-  </a>
+      <a class="why-seven-cover" href="WhyBees.html">
 
-  <div class="why-seven-copy">
-
-    <p class="why-seven-label">Featured New Release · Book Two</p>
-
-    <h2 id="why-seven-book2-title">WHY SEVEN? — BEYOND THE PATTERN</h2>
-
-    <p class="why-seven-subtitle">
-      From Ancient Knowledge to Human Wisdom
-    </p>
-
-    <p>
-      The journey continues beyond the ancient pattern of seven.
-      From early civilizations and sacred traditions to the
-      development of human understanding, B. K. Anderson
-      explores how knowledge becomes wisdom and how the
-      choices we make may shape humanity's future.
-    </p>
-
-    <a class="btn what-if-btn" href="Why Seven2.html">
-      View Book
-    </a>
-
-  </div>
-
-</section>
-
-    <!-- WHY SEVEN? FEATURED RELEASE -->
-    <section class="why-seven-feature" aria-labelledby="why-seven-title">
-      <a class="why-seven-cover" href="WhySeven.html" aria-label="View WHY SEVEN? book details">
-        <img src="Why Seven.jpg"
-             alt="WHY SEVEN? Following an Ancient Pattern Through Time by B. K. Anderson"
+        <img src="Why%20Bees.jpg"
+             alt="WHY BEES? by B. K. Anderson"
              loading="lazy">
+
       </a>
 
       <div class="why-seven-copy">
-        <p class="why-seven-label">Featured New Release · Book One</p>
-        <h2 id="why-seven-title">WHY SEVEN?</h2>
-        <p class="why-seven-subtitle">Following an Ancient Pattern Through Time</p>
-        <p>
-          Why does the number seven appear across so many ancient civilizations,
-          sacred traditions, and stories? Follow the trail through archaeology,
-          astronomy, early texts, and human history—separating the evidence
-          from interpretation while exploring a question that has echoed
-          through the ages.
+
+        <p class="why-seven-label">
+          Latest Release
         </p>
-        <a class="btn what-if-btn" href="WhySeven.html">View Book</a>
+
+        <h2 id="why-bees-title">
+          WHY BEES?
+        </h2>
+
+        <p class="why-seven-subtitle">
+          A Journey from Ancient Origins to Human Civilization
+          and Our Shared Future
+        </p>
+
+        <p>
+          Long before humanity walked the Earth, bees were already
+          helping shape the living world. Discover their remarkable
+          evolutionary history, their significance in ancient
+          civilizations, and the extraordinary intelligence of the hive.
+        </p>
+
+        <p>
+          From prehistoric honey hunters and the sacred symbolism
+          of ancient Egypt to modern scientific discoveries,
+          B. K. Anderson explores humanity's enduring relationship
+          with one of nature's most remarkable creatures.
+        </p>
+
+        <p>
+          What began as a question inspired by the Seven Bogs of Mars
+          series became a journey into natural history, cooperation,
+          interdependence, and the future of life on Earth.
+        </p>
+
+        <a class="btn what-if-btn" href="WhyBees.html">
+          Explore WHY BEES?
+        </a>
+
       </div>
+
     </section>
 
 
-       <!-- WHAT IF? FEATURED SECTION -->
+    <!-- WHAT IF? FEATURED SECTION -->
+
     <section class="what-if-feature">
 
       <h2>What If? — An Expanding Exploration</h2>
@@ -501,7 +516,9 @@
 
       <div class="what-if-books">
 
+
         <!-- BOOK ONE -->
+
         <article class="what-if-book">
 
           <h3>What If?</h3>
@@ -521,6 +538,7 @@
 
 
         <!-- BOOK TWO -->
+
         <article class="what-if-book">
 
           <h3>What If? — Beyond the Cycle</h3>
@@ -534,11 +552,12 @@
           <a class="btn" href="What-if2.html">
             Explore Book Two
           </a>
-         
+
         </article>
 
 
-              <!-- BOOK THREE -->
+        <!-- BOOK THREE -->
+
         <article class="what-if-book">
 
           <h3>What If? — The Shift</h3>
@@ -555,8 +574,10 @@
           </a>
 
         </article>
-        
+
+
         <!-- BOOK FOUR -->
+
         <article class="what-if-book">
 
           <span style="color:#d6b35a;font-weight:bold;">
@@ -584,11 +605,104 @@
       </div>
 
     </section>
- 
+
+
+    <!-- WHY SEVEN? BOOK TWO -->
+
+    <section class="why-seven-feature"
+             aria-labelledby="why-seven-book2-title">
+
+      <a class="why-seven-cover" href="Why%20Seven2.html">
+
+        <img src="Why%20Seven2.jpg"
+             alt="WHY SEVEN? Beyond the Pattern by B. K. Anderson"
+             loading="lazy">
+
+      </a>
+
+      <div class="why-seven-copy">
+
+        <p class="why-seven-label">
+          Featured Release · Book Two
+        </p>
+
+        <h2 id="why-seven-book2-title">
+          WHY SEVEN? — BEYOND THE PATTERN
+        </h2>
+
+        <p class="why-seven-subtitle">
+          From Ancient Knowledge to Human Wisdom
+        </p>
+
+        <p>
+          The journey continues beyond the ancient pattern of seven.
+          From early civilizations and sacred traditions to the
+          development of human understanding, B. K. Anderson
+          explores how knowledge becomes wisdom and how the
+          choices we make may shape humanity's future.
+        </p>
+
+        <a class="btn what-if-btn" href="Why%20Seven2.html">
+          View Book
+        </a>
+
+      </div>
+
+    </section>
+
+
+    <!-- WHY SEVEN? BOOK ONE -->
+
+    <section class="why-seven-feature"
+             aria-labelledby="why-seven-title">
+
+      <a class="why-seven-cover"
+         href="WhySeven.html"
+         aria-label="View WHY SEVEN? book details">
+
+        <img src="Why%20Seven.jpg"
+             alt="WHY SEVEN? Following an Ancient Pattern Through Time by B. K. Anderson"
+             loading="lazy">
+
+      </a>
+
+      <div class="why-seven-copy">
+
+        <p class="why-seven-label">
+          Featured Release · Book One
+        </p>
+
+        <h2 id="why-seven-title">
+          WHY SEVEN?
+        </h2>
+
+        <p class="why-seven-subtitle">
+          Following an Ancient Pattern Through Time
+        </p>
+
+        <p>
+          Why does the number seven appear across so many ancient civilizations,
+          sacred traditions, and stories? Follow the trail through archaeology,
+          astronomy, early texts, and human history—separating the evidence
+          from interpretation while exploring a question that has echoed
+          through the ages.
+        </p>
+
+        <a class="btn what-if-btn" href="WhySeven.html">
+          View Book
+        </a>
+
+      </div>
+
+    </section>
+
+
+    <!-- AUTHOR BIO AND FEATURED SERIES -->
 
     <section class="grid">
 
       <article class="card">
+
         <h2>Author Bio</h2>
 
         <p>
@@ -610,44 +724,59 @@
 
         <div class="series-list">
 
+
           <div class="series-item">
+
             <h3>The Bog Series</h3>
+
             <p>
               The beginning trilogy of awakening, living worlds,
               and the first movement toward restoration.
             </p>
+
             <a class="btn" href="bog-foundation-series.html">
               View Series
             </a>
+
           </div>
 
 
           <div class="series-item">
+
             <h3>The Seven Bogs of Mars</h3>
+
             <p>
               An eight-book restoration arc built around healing,
               belonging, and the waking of ancient worlds.
             </p>
+
             <a class="btn" href="seven-bogs-series.html">
               View Series
             </a>
+
           </div>
 
 
           <div class="series-item">
+
             <h3>The Seven Cities of Mars</h3>
+
             <p>
               The continuation of the Mars saga—where ancient cities
               awaken and humanity is invited to remember.
             </p>
+
             <a class="btn" href="seven-cities-of-mars.html">
               View Series
             </a>
+
           </div>
 
 
           <div class="series-item">
+
             <h3>The Seven Races of Mars</h3>
+
             <p>
               Following the awakening of the Seven Cities,
               seven ancient races begin their return,
@@ -659,60 +788,81 @@
             <a class="btn" href="seven-races-series.html">
               View Series
             </a>
+
           </div>
 
 
           <div class="series-item">
+
             <h3>3I-Atlas</h3>
+
             <p>
               Cosmic observation, wonder, and human response
               told through a larger unfolding mystery.
             </p>
+
             <a class="btn" href="3i-atlas-series.html">
               View Series
             </a>
+
           </div>
 
 
           <div class="series-item">
+
             <h3>Anderson Family Legacy</h3>
+
             <p>
               Books of remembrance, genealogy, and preserved
               family history for future generations.
             </p>
+
             <a class="btn" href="anderson-family-series.html">
               View Series
             </a>
+
           </div>
 
 
           <div class="series-item">
+
             <h3>Path of Light</h3>
+
             <p>
               Spiritual reflections centered on awareness,
               meaning, and inner alignment.
             </p>
+
             <a class="btn" href="path-of-light-series.html">
               View Series
             </a>
+
           </div>
 
 
           <div class="series-item">
+
             <h3>Anders Taft</h3>
+
             <p>
               Reflective and collaborative works exploring
               consciousness and stillness.
             </p>
+
             <a class="btn" href="anders-taft-series.html">
               View Series
             </a>
+
           </div>
 
         </div>
+
       </article>
+
     </section>
 
+
+    <!-- FOOTER -->
 
     <footer>
       © <span id="y"></span> B.K. Anderson — All Rights Reserved
