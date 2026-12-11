@@ -1,729 +1,330 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>B.K. Anderson | Author</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WHY BEES? | B.K. Anderson</title>
 
   <style>
-    :root{
-      --bg:#0b0c10;
-      --fg:#e8f0fe;
-      --muted:#b2bfdc;
-      --accent:#86c5ff;
-      --card:#141622;
-      --cardBorder:#23263a;
+    *{
+      box-sizing:border-box;
     }
 
-    *{box-sizing:border-box}
-
-    html,body{
+    body{
       margin:0;
-      padding:0;
-      background:var(--bg);
-      color:var(--fg);
-      font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
-    }
-
-    a{
-      color:var(--accent);
-      text-decoration:none;
-    }
-
-    a:hover{
-      text-decoration:underline;
+      background:#0b0c10;
+      color:#e8f0fe;
+      font-family:system-ui,Segoe UI,Arial,sans-serif;
+      line-height:1.7;
     }
 
     .page{
-      max-width:1180px;
-      margin:0 auto;
-      padding:32px 18px 60px;
+      max-width:1100px;
+      margin:auto;
+      padding:30px 20px;
     }
 
-    .hero{
+    .book{
       display:grid;
-      grid-template-columns:280px 1fr;
-      gap:28px;
-      align-items:center;
-      background:linear-gradient(180deg, rgba(20,22,34,.98), rgba(11,12,16,.95));
-      border:1px solid var(--cardBorder);
-      border-radius:24px;
-      padding:28px;
-      box-shadow:0 18px 50px rgba(0,0,0,.35);
-    }
-
-    .portrait-wrap{
-      background:rgba(255,255,255,.02);
-      border:1px solid var(--cardBorder);
+      grid-template-columns:300px 1fr;
+      gap:35px;
+      padding:30px;
+      border:1px solid #8f7430;
       border-radius:22px;
-      padding:16px;
-      text-align:center;
-      min-height:360px;
-      display:flex;
-      align-items:center;
-      justify-content:center;
+      background:linear-gradient(135deg,#221d14,#101016);
     }
 
-    .portrait-wrap img{
+    .cover img{
       width:100%;
-      max-width:240px;
       height:auto;
-      border-radius:18px;
-      display:block;
-      border:1px solid rgba(255,255,255,.08);
-      background:#101320;
+      border-radius:10px;
+      box-shadow:0 12px 30px rgba(0,0,0,.5);
     }
 
-    .hero-copy h1{
-      margin:0 0 10px;
-      font-size:clamp(34px,4vw,56px);
-      line-height:1.08;
+    h1{
+      color:#f0d57a;
+      font-size:clamp(36px,5vw,56px);
+      margin:0;
     }
 
-    .tagline{
-      margin:0 0 18px;
-      color:var(--accent);
-      font-size:clamp(16px,2vw,22px);
+    h2{
+      color:#f0d57a;
+      margin-top:25px;
     }
 
-    .hero-copy p{
-      margin:0 0 16px;
-      color:var(--muted);
-      line-height:1.7;
-      max-width:780px;
-      font-size:1.05rem;
+    .subtitle{
+      color:#e1bf65;
+      font-size:1.25rem;
+      font-weight:600;
     }
 
-    .actions,
-    .series-links{
-      display:flex;
-      gap:12px;
-      flex-wrap:wrap;
+    .author{
+      font-size:1.15rem;
+      color:#b2bfdc;
     }
 
-    .actions{
-      margin-top:20px;
+    .label{
+      color:#e1bf65;
+      font-weight:bold;
+      letter-spacing:2px;
+      text-transform:uppercase;
     }
 
-    .series-links{
-      margin-top:14px;
+    p{
+      color:#b2bfdc;
     }
 
     .btn{
       display:inline-block;
-      padding:12px 18px;
-      border:1px solid var(--cardBorder);
-      background:rgba(20,22,34,.9);
+      padding:12px 20px;
+      margin:8px 8px 8px 0;
+      border:1px solid #f0d57a;
       border-radius:999px;
-      color:var(--fg);
-      font-weight:600;
+      background:linear-gradient(180deg,#d6b35a,#9c7310);
+      color:#111;
+      text-decoration:none;
+      font-weight:bold;
     }
 
     .btn:hover{
-      border-color:var(--accent);
-      text-decoration:none;
+      background:#f0d57a;
     }
 
-    .author-btn{
-      background:linear-gradient(180deg,#d6b35a,#b8860b);
-      color:#111;
-      border-color:#f0d57a;
-      font-weight:bold;
+    .back{
+      background:#141622;
+      color:#e8f0fe;
+      border:1px solid #23263a;
     }
 
-    .what-if-btn{
-      background:linear-gradient(180deg,#d6b35a,#9c7310);
-      color:#111;
-      border-color:#f0d57a;
-      font-weight:bold;
+    .back:hover{
+      background:#23263a;
     }
 
-    /* Featured WHY SEVEN? book */
-    .why-seven-feature{
-      display:grid;
-      grid-template-columns:minmax(190px,270px) minmax(0,1fr);
-      gap:28px;
-      align-items:center;
-      margin-top:26px;
-      padding:28px;
-      border:1px solid #8f7430;
-      border-radius:22px;
-      background:linear-gradient(135deg,rgba(34,29,20,.98),rgba(15,16,22,.98));
+    .details{
+      margin-top:25px;
+      padding:20px;
+      background:#141622;
+      border:1px solid #23263a;
+      border-radius:16px;
     }
 
-    .why-seven-cover{
-      display:block;
-      max-width:270px;
-      width:100%;
-      margin:auto;
+    .details h2{
+      margin-top:0;
     }
 
-    .why-seven-cover img{
-      display:block;
-      width:100%;
-      height:auto;
-      border-radius:10px;
-      box-shadow:0 12px 30px rgba(0,0,0,.4);
+    .details p{
+      margin:5px 0;
     }
 
-    .why-seven-copy h2{
-      margin:4px 0 8px;
-      font-size:clamp(1.7rem,3vw,2.3rem);
+    .quote{
+      margin-top:25px;
+      padding:20px;
+      border-left:3px solid #d6b35a;
+      background:#141622;
+      font-style:italic;
       color:#f0d57a;
     }
 
-    .why-seven-copy p{
-      color:var(--muted);
-      line-height:1.7;
-      margin:0 0 16px;
-    }
-
-    .why-seven-copy .why-seven-label{
-      color:#e1bf65;
-      font-weight:700;
-      letter-spacing:.08em;
-      text-transform:uppercase;
-      font-size:.82rem;
-      margin-bottom:8px;
-    }
-
-    .why-seven-copy .why-seven-subtitle{
-      color:var(--fg);
-      font-weight:600;
-      font-size:1.08rem;
-    }
-
-    .grid{
-      display:grid;
-      grid-template-columns:1fr 1fr;
-      gap:22px;
-      margin-top:26px;
-    }
-
-    .card{
-      background:rgba(20,22,34,.95);
-      border:1px solid var(--cardBorder);
-      border-radius:22px;
-      padding:22px;
-    }
-
-    .card h2{
-      margin:0 0 12px;
-      font-size:1.4rem;
-    }
-
-    .card p{
-      margin:0;
-      color:var(--muted);
-      line-height:1.7;
-    }
-
-    .what-if-feature{
-      margin-top:26px;
-      background:linear-gradient(180deg,rgba(28,28,38,.98),rgba(15,16,22,.98));
-      border:1px solid #8f7430;
-      border-radius:22px;
-      padding:24px;
-    }
-
-    .what-if-feature h2{
-      margin:0 0 8px;
-      font-size:1.6rem;
-    }
-
-    .what-if-feature > p{
-      color:var(--muted);
-      line-height:1.7;
-      margin:0 0 18px;
-    }
-
-   .what-if-books{
-  display:grid;
-  grid-template-columns:repeat(2,minmax(0,1fr));
-  gap:16px;
-}
-
-    .what-if-book{
-      border:1px solid var(--cardBorder);
-      background:rgba(11,12,16,.75);
-      border-radius:18px;
-      padding:18px;
-    }
-
-    .what-if-book h3{
-      margin:0 0 8px;
-      font-size:1.15rem;
-    }
-
-    .what-if-book p{
-      margin:0 0 14px;
-      color:var(--muted);
-      line-height:1.6;
-    }
-
-    .coming-soon{
-      display:inline-block;
-      margin-bottom:12px;
-      padding:5px 10px;
-      border-radius:999px;
-      background:#d6b35a;
-      color:#111;
-      font-size:.78rem;
-      font-weight:700;
-    }
-
-    .series-list{
-      display:grid;
-      grid-template-columns:repeat(2,minmax(0,1fr));
-      gap:14px;
-      margin-top:16px;
-    }
-
-    .series-item{
-      border:1px solid var(--cardBorder);
-      background:rgba(11,12,16,.75);
-      border-radius:18px;
-      padding:16px;
-    }
-
-    .series-item h3{
-      margin:0 0 6px;
-      font-size:1.06rem;
-    }
-
-    .series-item p{
-      margin:0 0 12px;
-      color:var(--muted);
-      line-height:1.55;
-      min-height:48px;
-    }
-
     footer{
-      margin-top:28px;
       text-align:center;
-      color:var(--muted);
+      color:#b2bfdc;
       font-size:13px;
+      margin-top:35px;
     }
 
-    @media (max-width:900px){
-      .hero{
+    @media(max-width:800px){
+
+      .book{
         grid-template-columns:1fr;
+        padding:20px;
       }
 
-      .why-seven-feature{
-        grid-template-columns:1fr;
-        text-align:center;
+      .cover{
+        max-width:300px;
+        margin:auto;
       }
 
-      .portrait-wrap{
-        min-height:280px;
-      }
-
-      .grid{
-        grid-template-columns:1fr;
-      }
-
-      .series-list,
-      .what-if-books{
-        grid-template-columns:1fr;
-      }
     }
+
   </style>
 </head>
 
 <body>
-  <div class="page">
 
-    <section class="hero">
-      <div class="portrait-wrap">
-        <img src="bk-anderson.jpg"
-             alt="Portrait of B.K. Anderson"
-             loading="lazy">
-      </div>
+<div class="page">
 
-      <div class="hero-copy">
-        <h1>B.K. Anderson</h1>
-
-        <p class="tagline">
-          Author of reflective fiction, family legacy, spiritual writing,
-          cosmic exploration, and the questions that lead us beyond what we think we know.
-        </p>
-
-        <p>
-          Welcome to the official author website of B.K. Anderson.
-          Discover stories ranging from Mars and living worlds to ancestry,
-          remembrance, consciousness, ancient mysteries, and the simple question
-          that can open an entirely new path: What if?
-        </p>
-
-        <div class="actions">
-          <a class="btn" href="books.html">Browse All Books</a>
-
-          <a class="btn"
-             href="https://www.amazon.com/stores/Brian-K-Anderson/author/B0G2KBTMPX"
-             target="_blank"
-             rel="noopener">
-             Buy on Amazon
-          </a>
-
-          <a class="btn" href="mailto:keithier@benlomand.net">
-            Contact
-          </a>
-
-          <a href="about.html" class="btn">
-            About the Author
-          </a>
-        </div>
-
-        <div class="series-links">
-
-          <a class="btn" href="What-if.html">
-            What If?
-          </a>
-
-          <a class="btn" href="WhySeven.html">
-            WHY SEVEN?
-          </a>
-
-          <a class="btn" href="bog-foundation-series.html">
-            Bog Series
-          </a>
-
-          <a class="btn" href="seven-bogs-series.html">
-            Seven Bogs of Mars
-          </a>
-
-          <a class="btn" href="3i-atlas-series.html">
-            3I-Atlas
-          </a>
-
-          <a class="btn" href="anderson-family-series.html">
-            Family Legacy
-          </a>
-
-          <a class="btn" href="path-of-light-series.html">
-            Path of Light
-          </a>
-
-          <a class="btn" href="anders-taft-series.html">
-            Anders Taft
-          </a>
-
-          <a class="btn" href="seven-cities-of-mars.html">
-            Seven Cities of Mars
-          </a>
-
-          <a class="btn" href="seven-races-series.html">
-            Seven Races of Mars
-          </a>
-
-          <a class="btn" href="the-last-ancestor.html">
-            The Last Ancestor
-          </a>
-
-        </div>
-      </div>
-    </section>
-
-
-<!-- WHY SEVEN? BOOK TWO FEATURED RELEASE -->
-
-<section class="why-seven-feature" aria-labelledby="why-seven-book2-title">
-
-  <a class="why-seven-cover" href="Why Seven2.html">
-    <img
-      src="Why Seven2.jpg"
-      alt="WHY SEVEN? Beyond the Pattern by B. K. Anderson"
-      loading="lazy">
+  <a class="btn back" href="index.html">
+    Return to Homepage
   </a>
 
-  <div class="why-seven-copy">
+  <section class="book">
 
-    <p class="why-seven-label">Featured New Release · Book Two</p>
+    <div class="cover">
 
-    <h2 id="why-seven-book2-title">WHY SEVEN? — BEYOND THE PATTERN</h2>
+      <img src="WhyBees.jpg"
+           alt="WHY BEES? by B.K. Anderson">
 
-    <p class="why-seven-subtitle">
-      From Ancient Knowledge to Human Wisdom
-    </p>
+    </div>
 
-    <p>
-      The journey continues beyond the ancient pattern of seven.
-      From early civilizations and sacred traditions to the
-      development of human understanding, B. K. Anderson
-      explores how knowledge becomes wisdom and how the
-      choices we make may shape humanity's future.
-    </p>
+    <div class="description">
 
-    <a class="btn what-if-btn" href="Why Seven2.html">
-      View Book
-    </a>
+      <p class="label">New Release</p>
 
-  </div>
+      <h1>WHY BEES?</h1>
 
-</section>
-
-    <!-- WHY SEVEN? FEATURED RELEASE -->
-    <section class="why-seven-feature" aria-labelledby="why-seven-title">
-      <a class="why-seven-cover" href="WhySeven.html" aria-label="View WHY SEVEN? book details">
-        <img src="Why Seven.jpg"
-             alt="WHY SEVEN? Following an Ancient Pattern Through Time by B. K. Anderson"
-             loading="lazy">
-      </a>
-
-      <div class="why-seven-copy">
-        <p class="why-seven-label">Featured New Release · Book One</p>
-        <h2 id="why-seven-title">WHY SEVEN?</h2>
-        <p class="why-seven-subtitle">Following an Ancient Pattern Through Time</p>
-        <p>
-          Why does the number seven appear across so many ancient civilizations,
-          sacred traditions, and stories? Follow the trail through archaeology,
-          astronomy, early texts, and human history—separating the evidence
-          from interpretation while exploring a question that has echoed
-          through the ages.
-        </p>
-        <a class="btn what-if-btn" href="WhySeven.html">View Book</a>
-      </div>
-    </section>
-
-
-       <!-- WHAT IF? FEATURED SECTION -->
-    <section class="what-if-feature">
-
-      <h2>What If? — An Expanding Exploration</h2>
-
-      <p>
-        A journey that begins with a simple question and follows the trail
-        through ancient civilizations, archaeology, traditional stories,
-        human origins, consciousness, repeating cycles, and the possibility
-        that humanity's greatest discoveries may begin by asking a different question.
+      <p class="subtitle">
+        A Journey from Ancient Origins to Human Civilization
+        and Our Shared Future
       </p>
 
-      <div class="what-if-books">
+      <p class="author">By B. K. Anderson</p>
 
-        <!-- BOOK ONE -->
-        <article class="what-if-book">
+      <h2>About the Book</h2>
 
-          <h3>What If?</h3>
+      <p>
+        Long before humanity walked the Earth, bees were
+        already helping shape the living world. Their
+        evolutionary history stretches back to an age
+        when dinosaurs still roamed the planet.
+      </p>
 
-          <p>
-            Beginning with questions raised by Mesa Verde and the ancient past,
-            B.K. Anderson follows an unexpected trail through history,
-            archaeology, Sumer, traditional accounts, and mysteries that
-            continue to challenge what we think we know.
-          </p>
+      <p>
+        But why have these small creatures held such
+        an important place in human history?
+        Why did ancient civilizations associate them
+        with royalty, creation, spirituality,
+        and even the divine?
+      </p>
 
-          <a class="btn" href="What-if.html">
-            Explore What If?
-          </a>
+      <p>
+        In WHY BEES?, author B. K. Anderson takes
+        readers on an extraordinary journey through
+        natural history, archaeology, ancient
+        civilizations, and modern scientific discovery.
+      </p>
 
-        </article>
+      <p>
+        From prehistoric honey hunters and the
+        development of organized beekeeping to the
+        sacred symbolism of ancient Egypt, explore
+        humanity's enduring relationship with one
+        of nature's most remarkable creatures.
+      </p>
 
+      <p>
+        Discover how honey and beeswax influenced
+        medicine, trade, technology, religion,
+        and royal authority.
+      </p>
 
-        <!-- BOOK TWO -->
-        <article class="what-if-book">
+      <p>
+        Journey inside the hive to explore the
+        language of the waggle dance, collective
+        decision-making, royal jelly, propolis,
+        and the extraordinary cooperation that
+        allows a colony to survive.
+      </p>
 
-          <h3>What If? — Beyond the Cycle</h3>
+      <p>
+        The investigation also examines the challenges
+        facing bees today, including habitat loss,
+        pesticides, parasites, climate change,
+        and humanity's responsibility to protect
+        the natural world.
+      </p>
 
-          <p>
-            The questions continue beyond the rise and fall of civilizations
-            toward a larger possibility: can humanity recognize the patterns
-            it has repeated and choose a different path forward?
-          </p>
+      <h2>How the Journey Began</h2>
 
-          <a class="btn" href="What-if2.html">
-            Explore Book Two
-          </a>
-         
-        </article>
+      <p>
+        The inspiration for this book came from
+        an unexpected source: the appearance of
+        bees in the author's fictional Seven Bogs
+        of Mars series.
+      </p>
 
+      <p>
+        What began as a question arising from
+        science fiction developed into a deeper
+        investigation of the history, intelligence,
+        symbolism, and ecological importance
+        of these remarkable insects.
+      </p>
 
-              <!-- BOOK THREE -->
-        <article class="what-if-book">
+      <p>
+        Drawing upon scientific research,
+        archaeological evidence, historical records,
+        and personal reflection, Anderson carefully
+        distinguishes documented knowledge from
+        interpretation and unanswered questions.
+      </p>
 
-          <h3>What If? — The Shift</h3>
+      <div class="quote">
 
-          <p>
-            The journey moves beyond recognizing humanity's repeating
-            cycles to the possibility of change itself. What happens when
-            individuals begin making different choices—and those choices
-            slowly change the direction of the whole?
-          </p>
-
-          <a class="btn" href="What-if3.html">
-            Explore The Shift
-          </a>
-
-        </article>
-        
-        <!-- BOOK FOUR -->
-        <article class="what-if-book">
-
-          <span style="color:#d6b35a;font-weight:bold;">
-            NEW RELEASE — AVAILABLE NOW
-          </span>
-
-          <h3>What If? — The Final Choice</h3>
-
-          <p><em>When Wisdom Becomes Love</em></p>
-
-          <p>
-            What if humanity's greatest evolutionary step
-            is learning to love? The fourth book brings
-            together the journey through consciousness,
-            free will, spiritual awakening, the teachings
-            of Jesus, and the possibility of human unity.
-          </p>
-
-          <a class="btn what-if-btn" href="What-if4.html">
-            Explore Book Four
-          </a>
-
-        </article>
+        Perhaps the greatest discovery was not simply
+        learning why bees are important. It was
+        learning to see them. And perhaps, through
+        seeing them, we can learn to see the rest
+        of the living world a little differently
+        as well.
 
       </div>
 
-    </section>
- 
+      <div class="details">
 
-    <section class="grid">
+        <h2>Book Details</h2>
 
-      <article class="card">
-        <h2>Author Bio</h2>
+        <p><strong>Author:</strong> B. K. Anderson</p>
 
-        <p>
-          B.K. Anderson writes stories shaped by endurance, memory,
-          restoration, curiosity, and spiritual reflection.
-          His work ranges from speculative worlds and cosmic mysteries
-          to family-history projects and explorations of humanity's ancient past.
-          Across each series, his focus remains the same:
-          to create books that invite readers to pause, reflect,
-          wonder, and ask their own questions.
+        <p><strong>Genre:</strong> Nonfiction</p>
+
+        <p><strong>Subjects:</strong>
+          Natural History, Science, Archaeology
         </p>
 
-      </article>
+        <p><strong>Format:</strong> Paperback</p>
 
+        <p><strong>Trim Size:</strong> 6 x 9 inches</p>
 
-      <article class="card">
+        <p><strong>ISBN:</strong> 9798983209008</p>
 
-        <h2>Featured Series</h2>
+        <p><strong>Paperback Price:</strong> $19.99</p>
 
-        <div class="series-list">
+        <p><strong>Publication Year:</strong> 2026</p>
 
-          <div class="series-item">
-            <h3>The Bog Series</h3>
-            <p>
-              The beginning trilogy of awakening, living worlds,
-              and the first movement toward restoration.
-            </p>
-            <a class="btn" href="bog-foundation-series.html">
-              View Series
-            </a>
-          </div>
+      </div>
 
+      <h2>Find the Book</h2>
 
-          <div class="series-item">
-            <h3>The Seven Bogs of Mars</h3>
-            <p>
-              An eight-book restoration arc built around healing,
-              belonging, and the waking of ancient worlds.
-            </p>
-            <a class="btn" href="seven-bogs-series.html">
-              View Series
-            </a>
-          </div>
+      <a class="btn"
+         href="https://www.amazon.com/stores/Brian-K-Anderson/author/B0G2KBTMPX"
+         target="_blank"
+         rel="noopener">
+        Amazon Author Store
+      </a>
 
+      <a class="btn back" href="books.html">
+        Browse All Books
+      </a>
 
-          <div class="series-item">
-            <h3>The Seven Cities of Mars</h3>
-            <p>
-              The continuation of the Mars saga—where ancient cities
-              awaken and humanity is invited to remember.
-            </p>
-            <a class="btn" href="seven-cities-of-mars.html">
-              View Series
-            </a>
-          </div>
+      <a class="btn back" href="index.html">
+        Return to Homepage
+      </a>
 
+    </div>
 
-          <div class="series-item">
-            <h3>The Seven Races of Mars</h3>
-            <p>
-              Following the awakening of the Seven Cities,
-              seven ancient races begin their return,
-              bringing new lessons of patience, movement,
-              emergence, balance, passage, interconnection,
-              and remembrance.
-            </p>
+  </section>
 
-            <a class="btn" href="seven-races-series.html">
-              View Series
-            </a>
-          </div>
+  <footer>
+    &copy; <span id="y"></span>
+    B.K. Anderson — All Rights Reserved
+  </footer>
 
+</div>
 
-          <div class="series-item">
-            <h3>3I-Atlas</h3>
-            <p>
-              Cosmic observation, wonder, and human response
-              told through a larger unfolding mystery.
-            </p>
-            <a class="btn" href="3i-atlas-series.html">
-              View Series
-            </a>
-          </div>
-
-
-          <div class="series-item">
-            <h3>Anderson Family Legacy</h3>
-            <p>
-              Books of remembrance, genealogy, and preserved
-              family history for future generations.
-            </p>
-            <a class="btn" href="anderson-family-series.html">
-              View Series
-            </a>
-          </div>
-
-
-          <div class="series-item">
-            <h3>Path of Light</h3>
-            <p>
-              Spiritual reflections centered on awareness,
-              meaning, and inner alignment.
-            </p>
-            <a class="btn" href="path-of-light-series.html">
-              View Series
-            </a>
-          </div>
-
-
-          <div class="series-item">
-            <h3>Anders Taft</h3>
-            <p>
-              Reflective and collaborative works exploring
-              consciousness and stillness.
-            </p>
-            <a class="btn" href="anders-taft-series.html">
-              View Series
-            </a>
-          </div>
-
-        </div>
-      </article>
-    </section>
-
-
-    <footer>
-      © <span id="y"></span> B.K. Anderson — All Rights Reserved
-    </footer>
-
-  </div>
-
-  <script>
-    document.getElementById("y").textContent =
-      new Date().getFullYear();
-  </script>
+<script>
+  document.getElementById("y").textContent =
+    new Date().getFullYear();
+</script>
 
 </body>
 </html>
