@@ -138,9 +138,11 @@ h1{
 }
 
 .what-if-cover{
+  display:block;
   width:100%;
+  height:auto;
   aspect-ratio:2/3;
-  object-fit:cover;
+  object-fit:contain;
   border-radius:10px;
   border:1px solid var(--cardBorder);
   background:#000;
@@ -335,6 +337,11 @@ footer{
     grid-template-columns:110px minmax(0,1fr);
   }
 }
+
+/* Book catalog navigation and responsive cover sizing */
+header > .series{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 14px;margin-top:14px;line-height:1.5}
+.what-if-card > a{display:block;min-width:0;align-self:start}
+.what-if-card > div{min-width:0}
 
 /* WHY DO WE LOOK UP? */
 .lookup-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
@@ -1206,4 +1213,5 @@ document.getElementById("year").textContent =
 
 </body>
 </html>
+
 
