@@ -3,138 +3,294 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>About Brian Keith Anderson</title>
-
+<meta name="description" content="Meet B. K. Anderson, author from Henry's Cove, Tennessee, and explore his books in family history, science fiction, astronomy, and spiritual reflection.">
+<title>About the Author | B. K. Anderson</title>
 <style>
-body{
-  margin:0;
-  font-family:Georgia,serif;
-  background:#0d0f0b;
-  color:#f4ecd2;
-  line-height:1.6;
+:root{color-scheme:dark;--bg:#10141c;--panel:#191f2b;--panel-alt:#202837;--line:#354258;--gold:#e8c66e;--text:#f0eee7;--muted:#c4cbd9;--link:#c9e4ff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:radial-gradient(ellipse at 50% 0%,#232c3c 0%,var(--bg) 48%);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.65}
+a{color:var(--link);text-underline-offset:4px}
+a:focus-visible{outline:3px solid var(--gold);outline-offset:4px;border-radius:4px}
+.wrap{width:min(1120px,100%);margin:auto;padding:0 24px}
+header{padding:24px 0 16px;border-bottom:1px solid var(--line)}
+nav{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.brand{color:var(--gold);font-family:Georgia,serif;font-size:1.24rem;font-weight:bold;text-decoration:none}
+.nav-links,.actions,.jump-links{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.nav-links a,.jump-links a,.button{display:inline-flex;align-items:center;justify-content:center;padding:8px 15px;border:1px solid #53647c;border-radius:24px;color:var(--text);text-decoration:none;font-size:.94rem;font-weight:600;line-height:1.4}
+.nav-links a:hover,.jump-links a:hover,.button:hover{border-color:var(--gold);color:var(--gold);background:#273143}
+.button.primary{background:var(--gold);color:#201a0e;border-color:var(--gold)}
+.button.primary:hover{background:#f7dc9a;color:#18140d}
+main{padding:36px 0 48px}
+h1,h2,h3,h4,p{margin-top:0}
+h1,h2{font-family:Georgia,serif;color:var(--gold);line-height:1.2}
+h1{font-size:clamp(2.2rem,5vw,3.4rem);margin-bottom:8px;letter-spacing:-.025em}
+h2{font-size:clamp(1.7rem,3vw,2.1rem);margin-bottom:16px}
+h3{color:var(--gold);font-size:1.32rem;line-height:1.4;margin:0}
+h4{font-size:1.1rem;color:var(--text);line-height:1.4;margin-bottom:12px}
+p{margin-bottom:16px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(180px,270px);gap:36px;align-items:center;border:1px solid #8b7442;border-radius:16px;background:linear-gradient(130deg,#252c38,#171d28);padding:36px;margin-bottom:32px}
+.byline{font-weight:600;color:var(--muted);margin-bottom:20px}
+.hero p{max-width:650px}
+.portrait{width:100%;max-width:270px;margin:0 auto}
+.portrait img,.landscape img{display:block;width:100%;height:auto;border:1px solid #8b7442;border-radius:10px}
+.journey{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:center;margin-bottom:36px}
+.landscape{margin:0}
+.landscape figcaption{font-size:.88rem;color:var(--muted);font-style:italic;text-align:center;margin-top:10px}
+.journey-copy p:last-child{margin-bottom:0}
+.bibliography{border-top:1px solid var(--line);padding-top:32px}
+.bibliography>p{color:var(--muted);max-width:760px}
+.jump-links{margin:20px 0 32px}
+.category{margin:0 0 30px}
+.category-heading{display:flex;align-items:baseline;gap:14px;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:14px}
+.category-heading span{color:var(--muted);font-size:.9rem;white-space:nowrap}
+.collections{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:start}
+.collections.single{grid-template-columns:1fr}
+.collection{padding:20px;border:1px solid var(--line);background:linear-gradient(155deg,var(--panel-alt),var(--panel));border-radius:12px;min-width:0}
+.book-list{list-style:none;padding:0;margin:0}
+.book-list li{border-top:1px solid #354153}
+.book-list li:first-child{border-top:none}
+.book-list a{display:block;padding:9px 0;color:var(--link);text-decoration:none;line-height:1.45;overflow-wrap:break-word}
+.book-list a:hover{color:var(--gold);text-decoration:underline}
+.collections.single .book-list{columns:2;column-gap:28px}
+.collections.single .book-list li{break-inside:avoid;border-top:none;border-bottom:1px solid #354153}
+.series-link{display:inline-block;margin-top:12px;color:var(--gold);font-size:.9rem;text-decoration:none;font-weight:600}
+.series-link:hover{text-decoration:underline}
+.closing{margin-top:38px;border:1px solid #8b7442;border-radius:14px;background:var(--panel);padding:28px}
+.closing blockquote{padding:12px 0 12px 18px;margin:18px 0 26px;border-left:3px solid var(--gold);color:var(--gold);font-family:Georgia,serif;font-style:italic;font-size:1.13rem;line-height:1.7}
+footer{border-top:1px solid var(--line);text-align:center;padding:24px 0 32px;color:var(--muted);font-size:.9rem}
+@media(max-width:720px){
+.wrap{padding:0 16px}
+header{padding-top:16px}
+main{padding-top:22px}
+.hero{gap:22px;padding:24px;grid-template-columns:1fr}
+.portrait{grid-row:1;max-width:210px}
+.journey,.collections,.collections.single{grid-template-columns:1fr}
+.collections.single .book-list{columns:1}
+.closing{padding:22px}
 }
-
-.container{
-  max-width:1000px;
-  margin:auto;
-  padding:30px 20px;
-}
-
-h1,h2{
-  color:#d6b35a;
-  text-align:center;
-}
-
-p{
-  font-size:1.05em;
-}
-
-.author-photo{
-  text-align:center;
-  margin:30px 0;
-}
-
-.author-photo img{
-  max-width:100%;
-  width:700px;
-  border:2px solid #d6b35a;
-  box-shadow:0 0 20px rgba(214,179,90,.4);
-}
-
-.button{
-  display:inline-block;
-  margin:10px;
-  padding:12px 20px;
-  background:#d6b35a;
-  color:#111;
-  text-decoration:none;
-  font-weight:bold;
-  border-radius:6px;
-}
-
-.button:hover{
-  background:#f0d57a;
-}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
-
 <body>
+<header>
+  <div class="wrap">
+    <nav aria-label="Main navigation">
+      <a class="brand" href="index.html">The Worlds of B. K. Anderson</a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="books.html">All Books</a>
+        <a href="#bibliography">Author Bibliography</a>
+      </div>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <section class="hero" aria-labelledby="author-name">
+    <div>
+      <h1 id="author-name">Brian Keith Anderson</h1>
+      <p class="byline">Author &bull; Tennessee family historian</p>
+      <p>Welcome. I am Brian Keith Anderson, an author from Henry's Cove, Tennessee. My writing combines family history, spiritual reflection, science fiction, and the belief that every person carries a story worth remembering.</p>
+      <p>From the stories of my ancestors to the mysteries of the ancient world and the distant reaches of the universe, my books explore where we have been, who we are, and what we might become.</p>
+      <div class="actions">
+        <a class="button primary" href="#bibliography">Explore My 55 Titles</a>
+        <a class="button" href="books.html">Browse the Book Collection</a>
+      </div>
+    </div>
+    <figure class="portrait"><img src="B-K-Anderson.jpg" alt="Brian Keith Anderson"></figure>
+  </section>
 
-<div class="container">
+  <section class="journey" aria-labelledby="journey-title">
+    <div class="journey-copy">
+      <h2 id="journey-title">My Journey</h2>
+      <p>After a 47-year career in the grain industry, I retired and devoted more time to preserving family history and pursuing a lifelong interest in writing. What began as genealogy research eventually grew into a passion for telling stories, exploring ideas, and preserving the experiences of the people and places that helped shape my life.</p>
+      <p>Many of my books are inspired by the landscapes of Tennessee, the lessons passed down through generations, and a fascination with humanity's search for meaning, connection, and purpose.</p>
+    </div>
+    <figure class="landscape">
+      <img src="my-home.jpg" alt="Henry's Cove, Tennessee">
+      <figcaption>Henry's Cove, Tennessee — the place that shaped my family history, values, and imagination.</figcaption>
+    </figure>
+  </section>
 
-<h1>About Brian Keith Anderson</h1>
+  <section class="bibliography" id="bibliography" aria-labelledby="bibliography-title">
+    <h2 id="bibliography-title">My Books &amp; Series</h2>
+    <p>Explore my complete website collection of 55 books and family-history works, organized by subject and series. Select any title to learn more about that book.</p>
+    <nav class="jump-links" aria-label="Browse bibliography by subject">
+      <a href="#nonfiction">Nonfiction &amp; Inquiry</a>
+      <a href="#atlas">Science Fiction</a>
+      <a href="#mars">The Mars Saga</a>
+      <a href="#spiritual">Spiritual &amp; Reflective Writing</a>
+      <a href="#family">Family Legacy &amp; Genealogy</a>
+    </nav>
+    <section class="category" id="nonfiction" aria-labelledby="nonfiction-title">
+        <div class="category-heading"><h3 id="nonfiction-title">Nonfiction &amp; Inquiry</h3><span>9 titles</span></div>
+        <div class="collections">
+          <article class="collection">
+            <h4>Why Do We Look Up?</h4>
+            <ul class="book-list">
+              <li><a href="whydowelookup1.html">Why Do We Look Up? — Book One: From the First Sky Watchers to the Moving Earth</a></li>
+              <li><a href="whydowelookup2.html">Why Do We Look Up? — Book Two: From the Telescope to the Edge of Knowing</a></li>
+            </ul>
+            <a class="series-link" href="whydowelookup.html">Explore collection <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="collection small">
+            <h4>Why Bees?</h4>
+            <ul class="book-list">
+              <li><a href="WhyBees.html">Why Bees? — A Journey from Ancient Origins to Human Civilization and Our Shared Future</a></li>
+            </ul>
+          </article>
+          <article class="collection">
+            <h4>What If?</h4>
+            <ul class="book-list">
+              <li><a href="What-if.html">What If?</a></li>
+              <li><a href="What-if2.html">What If? — Beyond the Cycle</a></li>
+              <li><a href="What-if3.html">What If? — The Shift</a></li>
+              <li><a href="What-if4.html">What If? — The Final Choice: When Wisdom Becomes Love</a></li>
+            </ul>
+          </article>
+          <article class="collection">
+            <h4>Why Seven?</h4>
+            <ul class="book-list">
+              <li><a href="WhySeven.html">Why Seven? — Following an Ancient Pattern Through Time</a></li>
+              <li><a href="Why%20Seven2.html">Why Seven? — Beyond the Pattern: From Ancient Knowledge to Human Wisdom</a></li>
+            </ul>
+          </article>
+        </div>
+      </section>
+      <section class="category" id="atlas" aria-labelledby="atlas-title">
+        <div class="category-heading"><h3 id="atlas-title">Science Fiction</h3><span>7 titles</span></div>
+        <div class="collections single">
+          <article class="collection">
+            <h4>3I-ATLAS Series</h4>
+            <ul class="book-list">
+              <li><a href="voyage-of-the-3I-atlas.html">Voyage of 3I-Atlas</a></li>
+              <li><a href="3i-atlas-the-lunar-key.html">3I-Atlas: The Lunar Key</a></li>
+              <li><a href="3I-AtlasTheSilenceResonance.html">3I-Atlas: The Silence Resonance</a></li>
+              <li><a href="3i-atlas-the-convergent.html">3I-Atlas: The Convergent</a></li>
+              <li><a href="3i-atlas-the-passing-giant.html">3I-Atlas: The Passing Giant</a></li>
+              <li><a href="the-neptune-threshold.html">3I-Atlas: The Neptune Threshold</a></li>
+              <li><a href="3I-AtlasTheSeventhHorizon.html">3I-Atlas: The Seventh Horizon</a></li>
+            </ul>
+            <a class="series-link" href="3i-atlas-series.html">Explore collection <span aria-hidden="true">→</span></a>
+          </article>
+        </div>
+      </section>
+      <section class="category" id="mars" aria-labelledby="mars-title">
+        <div class="category-heading"><h3 id="mars-title">The Mars Saga</h3><span>26 titles</span></div>
+        <div class="collections">
+          <article class="collection">
+            <h4>The Bog Awakening Trilogy</h4>
+            <ul class="book-list">
+              <li><a href="she-stirs.html">She Stirs</a></li>
+              <li><a href="she-seeks.html">She Seeks</a></li>
+              <li><a href="she-sows.html">She Sows</a></li>
+            </ul>
+            <a class="series-link" href="bog-foundation-series.html">Explore collection <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="collection">
+            <h4>The Seven Bogs of Mars</h4>
+            <ul class="book-list">
+              <li><a href="the-seven-bogs.html">The Seven Bogs of Mars</a></li>
+              <li><a href="bog-of-patience.html">The Bog of Patience</a></li>
+              <li><a href="bog-of-silence.html">The Bog of Silence</a></li>
+              <li><a href="bog-of-movement.html">The Bog of Movement</a></li>
+              <li><a href="bog-of-restaint.html">The Bog of Restraint</a></li>
+              <li><a href="bog-of-passage.html">The Bog of Passage</a></li>
+              <li><a href="bog-of-interconnection.html">The Bog of Interconnection</a></li>
+              <li><a href="bog-of-seventh-heart.html">The Bog of the Seventh Heart</a></li>
+            </ul>
+            <a class="series-link" href="seven-bogs-series.html">Explore collection <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="collection">
+            <h4>The Seven Cities of Mars</h4>
+            <ul class="book-list">
+              <li><a href="city-of-enduring-light.html">The City of Enduring Light</a></li>
+              <li><a href="city-of-silence.html">The City of Silence</a></li>
+              <li><a href="city-of-flowing-currents.html">The City of Flowing Currents</a></li>
+              <li><a href="city-of-restraint.html">The City of Restraint</a></li>
+              <li><a href="city-of-passage.html">The City of Passage</a></li>
+              <li><a href="city-of-interconnection.html">The City of Interconnection</a></li>
+              <li><a href="city-of-the-seventh-heart.html">The City of the Seventh Heart</a></li>
+            </ul>
+            <a class="series-link" href="seven-cities-of-mars.html">Explore collection <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="collection">
+            <h4>The Seven Races of Mars</h4>
+            <ul class="book-list">
+              <li><a href="enduring-ones.html">The Enduring Ones</a></li>
+              <li><a href="listeners.html">The Listeners</a></li>
+              <li><a href="flameborn.html">The Flameborn</a></li>
+              <li><a href="keepers-of-measure.html">The Keepers of Measure</a></li>
+              <li><a href="gatekeepers.html">The Gatekeepers</a></li>
+              <li><a href="weavers.html">The Weavers</a></li>
+              <li><a href="one-of-one.html">The One-of-One</a></li>
+            </ul>
+            <a class="series-link" href="seven-races-series.html">Explore collection <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="collection small">
+            <h4>The Last Ancestor</h4>
+            <ul class="book-list">
+              <li><a href="the-last-ancestor.html">The Last Ancestor</a></li>
+            </ul>
+          </article>
+        </div>
+      </section>
+      <section class="category" id="spiritual" aria-labelledby="spiritual-title">
+        <div class="category-heading"><h3 id="spiritual-title">Spiritual &amp; Reflective Writing</h3><span>5 titles</span></div>
+        <div class="collections">
+          <article class="collection">
+            <h4>Path of Light Series</h4>
+            <ul class="book-list">
+              <li><a href="my-path-of-divine-timing.html">My Path of Divine Timing</a></li>
+              <li><a href="my-path-of-light.html">The Path of Light</a></li>
+              <li><a href="anchor-of-light.html">Anchor of Light</a></li>
+            </ul>
+            <a class="series-link" href="path-of-light-series.html">Explore collection <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="collection">
+            <h4>Anders Taft Series</h4>
+            <ul class="book-list">
+              <li><a href="awakening-in-silence.html">Awakening in Silence</a></li>
+              <li><a href="echoes-of-light.html">The Echoes of Light</a></li>
+            </ul>
+            <a class="series-link" href="anders-taft-series.html">Explore collection <span aria-hidden="true">→</span></a>
+          </article>
+        </div>
+      </section>
+      <section class="category" id="family" aria-labelledby="family-title">
+        <div class="category-heading"><h3 id="family-title">Family Legacy &amp; Genealogy</h3><span>8 titles</span></div>
+        <div class="collections single">
+          <article class="collection">
+            <h4>Anderson Family Legacy</h4>
+            <ul class="book-list">
+              <li><a href="JWAnderson.html">John W. Anderson &amp; Minnie Bryan</a></li>
+              <li><a href="brown-and-adams-legacy.html">The Brown &amp; Adams Family Legacy</a></li>
+              <li><a href="anderson-manuscripe.html">Anderson Manuscript</a></li>
+              <li><a href="the-roberts-family-legacy.html">The Roberts Family Legacy</a></li>
+              <li><a href="sina-anderson-legacy.html">The Sina Anderson Legacy</a></li>
+              <li><a href="andrew-berry-anderson.html">Addressing Any and All Hesitations — The Story of Andrew Berry Anderson</a></li>
+              <li><a href="brandon-family-legacy.html">The Brandon Family Legacy</a></li>
+              <li><a href="phillips-family-legacy.html">The Phillips Family Legacy</a></li>
+            </ul>
+            <a class="series-link" href="anderson-family-series.html">Explore collection <span aria-hidden="true">→</span></a>
+          </article>
+        </div>
+      </section>
+  </section>
 
-<p>
-Welcome. I am Brian Keith Anderson, an author from Henry's Cove, Tennessee.
-My writing combines family history, spiritual reflection, science fiction,
-and the belief that every person carries a story worth remembering.
-</p>
-
-<div class="author-photo">
-  <img src="my-home.jpg" alt="Henry's Cove, Tennessee">
-  <p><em>Henry's Cove, Tennessee — the place that shaped my family history, values, and imagination.</em></p>
-</div>
-
-<h2>My Journey</h2>
-
-<p>
-After a 47-year career in the grain industry, I retired and devoted more time
-to preserving family history and pursuing a lifelong interest in writing.
-What began as genealogy research eventually grew into a passion for telling
-stories, exploring ideas, and preserving the experiences of the people and
-places that helped shape my life.
-</p>
-
-<p>
-Many of my books are inspired by the landscapes of Tennessee, the lessons
-passed down through generations, and a fascination with humanity's search
-for meaning, connection, and purpose.
-</p>
-
-<h2>Books and Series</h2>
-
-<ul>
-  <li>Family Legacy Series</li>
-  <li>Path of Light Series</li>
-  <li>3I-ATLAS Series</li>
-  <li>The Seven Bogs of Mars</li>
-  <li>The Seven Cities of Mars</li>
-  <li>The Seven Races of Mars</li>
-</ul>
-
-<h2>Why I Write</h2>
-
-<p>
-I enjoy exploring the questions that connect us all: Where do we come from?
-What can we learn from the past? How do we build a better future? Whether
-writing family history, spiritual reflections, or science-fiction adventures,
-my goal is to encourage curiosity, reflection, and a deeper appreciation
-for life's journey.
-</p>
-
-<h2>A Personal Note</h2>
-
-<p>
-My roots run deep in Tennessee, and I remain grateful for the people, places,
-and experiences that have shaped my path. Through my writing, I hope to preserve
-memories, inspire imagination, and remind readers that every life leaves a
-story worth telling.
-</p>
-
-<p>
-Thank you for visiting my website and exploring my work.
-I hope you enjoy the journey.
-</p>
-
-<div style="text-align:center; margin-top:40px;">
-  <a href="index.html" class="button">Back to Home</a>
-</div>
-  
-<div style="text-align:center; margin:30px 0;">
-  <img src="B-K-Anderson.jpg"
-       alt="Brian Keith Anderson"
-       style="max-width:100%; width:360px; border-radius:12px; border:2px solid #d6b35a; box-shadow:0 0 18px rgba(214,179,90,0.35);" />
-</div>
-
+  <section class="closing">
+    <h2>Why I Write</h2>
+    <p>I enjoy exploring the questions that connect us all: Where do we come from? What can we learn from the past? How do we build a better future? Whether writing family history, spiritual reflections, nonfiction, or science-fiction adventures, my goal is to encourage curiosity, reflection, and a deeper appreciation for life's journey.</p>
+    <blockquote>Science for the evidence. Faith for my spiritual understanding. Wonder for the possibilities.</blockquote>
+    <h2>A Personal Note</h2>
+    <p>My roots run deep in Tennessee, and I remain grateful for the people, places, and experiences that have shaped my path. Through my writing, I hope to preserve memories, inspire imagination, and remind readers that every life leaves a story worth telling.</p>
+    <p>Thank you for visiting my website and exploring my work. I hope you enjoy the journey.</p>
+    <div class="actions">
+      <a class="button primary" href="index.html">Back to Home</a>
+      <a class="button" href="books.html">Explore All Books</a>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap">B. K. Anderson &bull; Henry's Cove, Tennessee</div></footer>
 </body>
 </html>
