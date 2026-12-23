@@ -331,6 +331,20 @@
       }
     }
 
+
+    /* WHY DO WE LOOK UP? */
+    .lookup-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+    .lookup-card{display:grid;grid-template-columns:minmax(120px,155px) minmax(0,1fr);gap:18px;align-items:start;border:1px solid var(--cardBorder);background:rgba(11,12,16,.75);border-radius:18px;padding:16px}
+    .lookup-cover{display:block;width:100%;height:auto;aspect-ratio:2/3;object-fit:contain;border-radius:8px;box-shadow:0 8px 22px rgba(0,0,0,.35)}
+    .lookup-card h3{font-size:1.14rem;line-height:1.35;margin:0 0 9px;color:#f0d57a}
+    .lookup-card p{color:var(--muted);margin:0 0 14px;line-height:1.55}
+    .lookup-actions{display:flex;gap:8px;flex-wrap:wrap}
+    .lookup-actions .btn{padding:9px 13px;font-size:.9rem}
+    .lookup-buy{border-color:#f0d57a!important;background:linear-gradient(180deg,#d6b35a,#9c7310)!important;color:#111!important;font-weight:700}
+    .lookup-series-link{margin-top:18px}
+    @media(max-width:900px){.lookup-grid{grid-template-columns:1fr}}
+    @media(max-width:520px){.lookup-card{grid-template-columns:minmax(90px,110px) minmax(0,1fr);gap:12px;padding:12px}.lookup-card h3{font-size:1.04rem}.lookup-actions .btn{padding:8px 10px;font-size:.86rem}}
+
   </style>
 </head>
 
@@ -389,7 +403,11 @@
 
         <div class="series-links">
 
-          <a class="btn what-if-btn" href="WhyBees.html">
+          <a class="btn what-if-btn" href="whydowelookup.html">
+            WHY DO WE LOOK UP?
+          </a>
+
+          <a class="btn" href="WhyBees.html">
             WHY BEES?
           </a>
 
@@ -444,7 +462,45 @@
     </section>
 
 
-    <!-- WHY BEES? FEATURED NEW RELEASE -->
+    <!-- WHY DO WE LOOK UP? — LATEST RELEASES -->
+    <section class="what-if-feature" aria-labelledby="lookup-title">
+      <p class="why-seven-label" style="color:#e1bf65;font-weight:700;text-transform:uppercase;font-size:.82rem;margin-bottom:6px">Latest releases</p>
+      <h2 id="lookup-title" style="color:#f0d57a">WHY DO WE LOOK UP?</h2>
+      <p>From the earliest humans who watched the returning sky to modern telescopes and the frontiers of astronomy, B. K. Anderson explores how our understanding of the heavens has changed—and why the wonder of looking up remains. Both volumes are available in paperback and Kindle editions.</p>
+      <div class="lookup-grid">
+        <article class="lookup-card">
+      <a href="whydowelookup1.html" aria-label="Explore Book One">
+        <img class="lookup-cover" src="WhyDoWeLookUo1.jpg" alt="Why Do We Look Up? Book One: From the First Sky Watchers to the Moving Earth" loading="lazy" width="1024" height="1536">
+      </a>
+      <div>
+        <h3>Book One — From the First Sky Watchers to the Moving Earth</h3>
+        <p>Journey from humanity’s earliest observations of the sky through ancient calendars, monuments, civilizations, and navigation, to the revolutionary discovery that Earth moves.</p>
+        <div class="lookup-actions">
+          <a class="btn lookup-buy" href="https://www.amazon.com/dp/B0HX4NN8JW" target="_blank" rel="noopener noreferrer" aria-label="Book One paperback on Amazon">Paperback — $36.99</a>
+          <a class="btn" href="https://www.amazon.com/dp/B0HXFY3KR2" target="_blank" rel="noopener noreferrer" aria-label="Book One Kindle eBook on Amazon">Kindle — $9.99</a>
+          <a class="btn" href="whydowelookup1.html">Explore Book One</a>
+        </div>
+      </div>
+    </article>
+        <article class="lookup-card">
+      <a href="whydowelookup2.html" aria-label="Explore Book Two">
+        <img class="lookup-cover" src="WhyDoWeLookUp2.jpg" alt="Why Do We Look Up? Book Two: From the Telescope to the Edge of Knowing" loading="lazy" width="1024" height="1536">
+      </a>
+      <div>
+        <h3>Book Two — From the Telescope to the Edge of Knowing</h3>
+        <p>Follow the discoveries made possible by the telescope, the journey into space, the search for other worlds, and the mysteries that continue to expand our understanding of the cosmos.</p>
+        <div class="lookup-actions">
+          <a class="btn lookup-buy" href="https://www.amazon.com/dp/B0HX4HTDTX" target="_blank" rel="noopener noreferrer" aria-label="Book Two paperback on Amazon">Paperback — $36.99</a>
+          <a class="btn" href="https://www.amazon.com/dp/B0HXFVKD1B" target="_blank" rel="noopener noreferrer" aria-label="Book Two Kindle eBook on Amazon">Kindle — $9.99</a>
+          <a class="btn" href="whydowelookup2.html">Explore Book Two</a>
+        </div>
+      </div>
+    </article>
+      </div>
+      <div class="lookup-series-link"><a class="btn what-if-btn" href="whydowelookup.html">Explore the Complete Series</a></div>
+    </section>
+
+    <!-- WHY BEES? FEATURED RELEASE -->
 
     <section class="why-seven-feature"
              aria-labelledby="why-bees-title">
@@ -460,7 +516,7 @@
       <div class="why-seven-copy">
 
         <p class="why-seven-label">
-          Latest Release
+          Featured Release
         </p>
 
         <h2 id="why-bees-title">
@@ -877,3 +933,4 @@
 
 </body>
 </html>
+
