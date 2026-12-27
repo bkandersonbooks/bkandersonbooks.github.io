@@ -94,8 +94,37 @@ main{
 .btn:hover{background:#1c2135}
 
 h2{margin:0 0 10px;font-size:1.2rem}
-.meta{color:var(--muted);font-size:.95rem;margin:12px 0 14px}
-.details-text{max-width:760px;margin:20px auto 0;line-height:1.7}
+
+.meta{
+  color:var(--muted);
+  font-size:.95rem;
+  margin:12px 0 14px;
+}
+
+.details-text{
+  max-width:760px;
+  margin:20px auto 0;
+  line-height:1.7;
+}
+
+.trailer{
+  max-width:760px;
+  margin:28px auto 0;
+  padding-top:24px;
+  border-top:1px solid var(--cardBorder);
+  text-align:center;
+}
+
+.trailer iframe{
+  display:block;
+  width:100%;
+  max-width:360px;
+  aspect-ratio:9/16;
+  margin:14px auto;
+  border:1px solid var(--cardBorder);
+  border-radius:12px;
+  background:#000;
+}
 
 footer{
   padding:26px 16px;
@@ -104,6 +133,7 @@ footer{
 }
 </style>
 </head>
+
 <body>
 
 <header>
@@ -118,19 +148,24 @@ footer{
 
 <main>
   <section class="card">
+
     <div style="text-align:center;">
       <img class="thumb" src="SheStirsOne.jpg" alt="She Stirs cover"/>
 
       <div class="actions">
         <a class="btn" href="she-seeks.html">Next Book →</a>
+
         <a class="btn" href="https://shop.ingramspark.com/b/084?params=y5bY9Evri5oCldb6OYG0GyVlzQDhf6UeenzZFX9OYrl" target="_blank" rel="noopener">Buy Direct</a>
+
         <a class="btn" href="SheStirsOne.pdf" target="_blank" rel="noopener">Download Sample (PDF)</a>
+
         <a class="btn" href="https://www.amazon.com/s?i=digital-text&rh=p_27%3ABrian%2BKeith%2BAnderson&s=relevancerank&text=Brian+Keith+Anderson&ref=dp_byline_sr_ebooks_1" target="_blank" rel="noopener">Buy on Amazon</a>
       </div>
     </div>
 
     <div class="details-text">
       <h2>About This Book</h2>
+
       <p>
         <em>She Stirs</em> begins The Bog Series with the awakening of Saxifraga in a world that no longer sings the way it once did.
         The systems still function, but the bog listens—lonely, living, and waiting. As old balances falter, the memory of the world
@@ -142,10 +177,37 @@ footer{
         <div><strong>Series:</strong> The Bog Series</div>
       </div>
     </div>
+
+    <section class="trailer">
+      <h2>Official Book Trailer</h2>
+
+      <iframe
+        src="https://www.youtube-nocookie.com/embed/hZRa0bJxVyU"
+        title="She Stirs — Official Book Trailer"
+        loading="lazy"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        allowfullscreen>
+      </iframe>
+
+      <a class="btn"
+         href="https://youtube.com/shorts/hZRa0bJxVyU"
+         target="_blank"
+         rel="noopener">
+         Watch on YouTube
+      </a>
+    </section>
+
   </section>
 </main>
 
-<footer>© <span id="yr"></span> B.K. Anderson — All Rights Reserved</footer>
-<script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
+<footer>
+  © <span id="yr"></span> B.K. Anderson — All Rights Reserved
+</footer>
+
+<script>
+document.getElementById('yr').textContent = new Date().getFullYear();
+</script>
+
 </body>
 </html>
