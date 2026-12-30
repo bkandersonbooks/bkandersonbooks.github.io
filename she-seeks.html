@@ -97,6 +97,25 @@ h2{margin:0 0 10px;font-size:1.2rem}
 .meta{color:var(--muted);font-size:.95rem;margin:12px 0 14px}
 .details-text{max-width:760px;margin:20px auto 0;line-height:1.7}
 
+.trailer{
+  max-width:760px;
+  margin:28px auto 0;
+  padding-top:24px;
+  border-top:1px solid var(--cardBorder);
+  text-align:center;
+}
+
+.trailer iframe{
+  display:block;
+  width:100%;
+  max-width:360px;
+  aspect-ratio:9/16;
+  margin:14px auto;
+  border:1px solid var(--cardBorder);
+  border-radius:12px;
+  background:#000;
+}
+
 footer{
   padding:26px 16px;
   text-align:center;
@@ -141,6 +160,26 @@ footer{
         <div><strong>Series:</strong> The Bog Series</div>
       </div>
     </div>
+
+    <section class="trailer">
+      <h2>Official Book Trailer</h2>
+
+      <iframe
+        src="https://www.youtube-nocookie.com/embed/fkxn13817DU"
+        title="She Seeks — Official Book Trailer"
+        loading="lazy"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        allowfullscreen>
+      </iframe>
+
+      <a class="btn"
+         href="https://www.youtube.com/shorts/fkxn13817DU"
+         target="_blank"
+         rel="noopener noreferrer">
+        Watch on YouTube
+      </a>
+    </section>
   </section>
 </main>
 
